@@ -8,3 +8,6 @@ Looks at the City of Atnalta, Atlanta City Council, APD, APF, Operations Shield,
 
 ## Evidence
 Every relationship needs to have a source URL and a evidence label. Donations, board seats, campaign contributions, and employment relationships don't equal wrongdoings or some type of conflict of interest unless a official ethics disclosure, investigation, recusal, adjudication, or court records state as such. 
+
+
+Read the WIKI..
